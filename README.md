@@ -94,7 +94,7 @@ The [`healthcare_analytics.sql`](healthcare_analytics.sql) file is organized int
 | **3 — Import Validation** | Confirms row count (expected: 101,766) and inspects sample records |
 | **4 — Data Cleaning** | Casts numeric fields, replaces `?` and `Unknown/Invalid` with NULL, outputs `diabetic_data_clean` |
 | **5 — Data-Quality Validation** | Checks row count preservation, unique encounter IDs, and missing-value distribution |
-| **6 — Readmission Eligibility** | Excludes death/hospice discharge codes (11, 13, 14, 19, 20, 21, 26); outputs `readmission_analysis` (99,343 rows) |
+| **6 — Readmission Eligibility** | Excludes death/hospice discharge codes (11, 13, 14, 19, 20, 21); outputs `readmission_analysis` (99,343 rows) |
 | **7 — Business Analysis** | Seven SELECT queries answering clinical and operational questions |
 
 ### Business Questions Answered
