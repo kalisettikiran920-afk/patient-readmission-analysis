@@ -32,7 +32,7 @@ This project delivers a **Patient Readmission Analytics** solution built on the 
 
 The project covers the complete analytics pipeline — from raw data ingestion and cleaning in PostgreSQL, through structured business-question queries, to a fully interactive 3-page Power BI dashboard with **Executive Overview**, **Clinical Deep Dive**, and **Discharge Analysis** views.
 
-The analysis is grounded in a rigorous eligibility framework: encounters ending in death or hospice discharge (IDs 11, 13, 14, 19, 20, 21, 26) are excluded from the readmission denominator, leaving **99,343 eligible encounters** as the analytical base.
+The analysis is grounded in a rigorous eligibility framework: encounters ending in death or hospice discharge (IDs 11, 13, 14, 19, 20, 21) are excluded from the readmission denominator, leaving **99,343 eligible encounters** as the analytical base.
 
 ---
 
